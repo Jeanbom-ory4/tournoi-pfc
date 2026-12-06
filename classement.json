@@ -1,5 +1,10 @@
 {
  "v": 1,
+ "renonceMaster": [
+  "Sonia (STOW)",
+  "Badr (JAMB)",
+  "Teresa (STOW)"
+ ],
  "bareme": {
   "gc": {
    "label": "Grand chelem",
@@ -67,7 +72,7 @@
      "R32"
     ],
     [
-     "Nate (P2R)",
+     "Nate (FPICK)",
      "R16"
     ],
     [
@@ -107,7 +112,7 @@
      "R1"
     ],
     [
-     "Celine (FPICK)",
+     "Céline (FPICK)",
      "R16"
     ],
     [
@@ -131,7 +136,7 @@
      "R16"
     ],
     [
-     "Irham (STOW)",
+     "Irham (STOW-FUD)",
      "R1"
     ],
     [
@@ -155,7 +160,7 @@
      "R32"
     ],
     [
-     "Ludgy (PICK-MVX)",
+     "Ludgy (PICK)",
      "R1"
     ],
     [
@@ -231,7 +236,7 @@
      "R1"
     ],
     [
-     "Sukir (P2R)",
+     "Sukir (PICK)",
      "R1"
     ],
     [
@@ -300,7 +305,7 @@
      "4"
     ],
     [
-     "Celine (FPICK)",
+     "Céline (FPICK)",
      "R1"
     ],
     [
@@ -312,7 +317,7 @@
      "R1"
     ],
     [
-     "Ludgy (PICK-MVX)",
+     "Ludgy (PICK)",
      "R16"
     ],
     [
@@ -320,7 +325,7 @@
      "R1"
     ],
     [
-     "Nate (P2R)",
+     "Nate (FPICK)",
      "R1"
     ],
     [
@@ -364,7 +369,7 @@
      "R32"
     ],
     [
-     "Sukir (P2R)",
+     "Sukir (PICK)",
      "R32"
     ],
     [
@@ -428,7 +433,7 @@
      "R1"
     ],
     [
-     "Jean-Boris (PICK)",
+     "Boris (PICK)",
      "R1"
     ],
     [
@@ -484,7 +489,7 @@
      "R16"
     ],
     [
-     "Irham (STOW)",
+     "Irham (STOW-FUD)",
      "QF"
     ],
     [
@@ -516,17 +521,228 @@
      "R32"
     ]
    ],
-   "pf": true
+   "pf": true,
+   "url": "https://chifoumi-rsp-2026.vercel.app/"
+  },
+  {
+   "id": "bt-2026-11",
+   "nom": "Blind Test",
+   "date": "2026-11-16",
+   "type": "p500",
+   "pf": true,
+   "url": "https://tournoi-blindtest.vercel.app/",
+   "res": [
+    [
+     "Yanis (P2R)",
+     "V"
+    ],
+    [
+     "Lucile (RME)",
+     "F"
+    ],
+    [
+     "Francis (PICK)",
+     "3"
+    ],
+    [
+     "Sukir (PICK)",
+     "4"
+    ],
+    [
+     "Estelle (RME)",
+     "QF"
+    ],
+    [
+     "Benjamin (STOW)",
+     "R16"
+    ],
+    [
+     "Emmanuel (STOW)",
+     "R16"
+    ],
+    [
+     "Nate (FPICK)",
+     "R16"
+    ],
+    [
+     "Yann (PICK)",
+     "R16"
+    ],
+    [
+     "Angel (ICQA)",
+     "R32"
+    ],
+    [
+     "Badr (JAMB)",
+     "R32"
+    ],
+    [
+     "Boris (PICK)",
+     "R32"
+    ],
+    [
+     "Camille (P2R)",
+     "R32"
+    ],
+    [
+     "Oumou (ICQA)",
+     "R32"
+    ],
+    [
+     "Saoussan (AFE)",
+     "R32"
+    ],
+    [
+     "Umberto (PK-SN)",
+     "R32"
+    ],
+    [
+     "Yero (STOW)",
+     "R32"
+    ],
+    [
+     "Alex (STOW)",
+     "R1"
+    ],
+    [
+     "Brian (STOW)",
+     "R1"
+    ],
+    [
+     "Céline (FPICK)",
+     "R1"
+    ],
+    [
+     "Didier (STOW)",
+     "R1"
+    ],
+    [
+     "Dydy (PICK)",
+     "R1"
+    ],
+    [
+     "Farid (ICQA)",
+     "R1"
+    ],
+    [
+     "Fouzia (ICQA)",
+     "R1"
+    ],
+    [
+     "Greg (SHIP)",
+     "R1"
+    ],
+    [
+     "Hicham (ICQA)",
+     "R1"
+    ],
+    [
+     "Irham (STOW-FUD)",
+     "R1"
+    ],
+    [
+     "Ludgy (PICK)",
+     "R1"
+    ],
+    [
+     "Marine (STOW-FUD)",
+     "R1"
+    ],
+    [
+     "Pradipe (PICK)",
+     "R1"
+    ],
+    [
+     "Sofiane (STOW)",
+     "R1"
+    ],
+    [
+     "Thibaud (PICK)",
+     "R1"
+    ],
+    [
+     "Théo (ICQA)",
+     "R1"
+    ]
+   ]
+  },
+  {
+   "id": "cm-2026-11",
+   "nom": "Colis mystère",
+   "date": "2026-11-23",
+   "type": "p250",
+   "pf": true,
+   "url": "https://tournoi-colis-mystere.vercel.app/",
+   "res": [
+    [
+     "Boris (PICK)",
+     "V"
+    ],
+    [
+     "Erwan (AFM)",
+     "F"
+    ],
+    [
+     "Badr (JAMB)",
+     "3"
+    ],
+    [
+     "Gerard (YARD)",
+     "4"
+    ],
+    [
+     "Oumou (ICQA)",
+     "QF"
+    ],
+    [
+     "Teresa (STOW)",
+     "QF"
+    ],
+    [
+     "Céline (FPICK)",
+     "R16"
+    ],
+    [
+     "Farid (ICQA)",
+     "R16"
+    ],
+    [
+     "Francis (PICK)",
+     "R16"
+    ],
+    [
+     "Louis (ICQA)",
+     "R16"
+    ],
+    [
+     "Nate (FPICK)",
+     "R16"
+    ],
+    [
+     "Sofiane (STOW)",
+     "R16"
+    ],
+    [
+     "Umberto (PK-SN)",
+     "R16"
+    ],
+    [
+     "Yanis (P2R)",
+     "R16"
+    ]
+   ]
   }
  ],
  "saison": 2026,
  "aVenir": [
   {
-   "nom": "Blind Test",
-   "type": "p500",
-   "date": "2026-11-16",
+   "nom": "Master Final",
+   "type": "master",
+   "date": "2026-12-07",
    "pf": true,
-   "url": "https://tournoi-blindtest.vercel.app/"
+   "heure": "13:30",
+   "bouton": "👑 Voir les qualifiés",
+   "url": "https://tournoi-master.vercel.app/"
   }
  ]
 }
