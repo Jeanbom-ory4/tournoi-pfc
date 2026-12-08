@@ -3,7 +3,9 @@
  "renonceMaster": [
   "Sonia (STOW)",
   "Badr (JAMB)",
-  "Teresa (STOW)"
+  "Teresa (STOW)",
+  "Didier (STOW)",
+  "Louis (ICQA)"
  ],
  "bareme": {
   "gc": {
@@ -741,8 +743,8 @@
    "date": "2026-12-07",
    "pf": true,
    "heure": "13:30",
-   "bouton": "👑 Voir les qualifiés",
-   "url": "https://tournoi-master.vercel.app/"
+   "url": "https://tournoi-master.vercel.app/",
+   "bouton": "👑 Voir les qualifiés"
   }
  ]
 }
