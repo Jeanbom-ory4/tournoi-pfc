@@ -733,18 +733,50 @@
      "R16"
     ]
    ]
+  },
+  {
+   "id": "master-2026-12",
+   "nom": "Master Final",
+   "date": "2026-12-07",
+   "type": "master",
+   "pf": true,
+   "res": [
+    [
+     "Lucile (RME)",
+     "V"
+    ],
+    [
+     "Erwan (AFM)",
+     "F"
+    ],
+    [
+     "Francis (PICK)",
+     "3"
+    ],
+    [
+     "Yann (PICK)",
+     "4"
+    ],
+    [
+     "Yanis (P2R)",
+     "QF"
+    ],
+    [
+     "Boris (PICK)",
+     "QF"
+    ],
+    [
+     "Sukir (PICK)",
+     "QF"
+    ],
+    [
+     "Saoussan (AFE)",
+     "QF"
+    ]
+   ],
+   "url": "https://tournoi-master.vercel.app/"
   }
  ],
  "saison": 2026,
- "aVenir": [
-  {
-   "nom": "Master Final",
-   "type": "master",
-   "date": "2026-12-07",
-   "pf": true,
-   "heure": "13:30",
-   "url": "https://tournoi-master.vercel.app/",
-   "bouton": "👑 Voir les qualifiés"
-  }
- ]
+ "aVenir": []
 }
