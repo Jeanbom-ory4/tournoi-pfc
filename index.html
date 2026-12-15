@@ -422,7 +422,7 @@ function classementView(){
     <div class="mb-2">${c.rows.length?show.map(row).join(''):'<p class="text-sm opacity-90 text-center py-2">Aucun résultat pour cette saison pour le moment.</p>'}</div>
     ${c.rows.length>show.length?`<p class="text-xs text-center opacity-80 mb-2">Seul le Top 10 est affiché.</p>`:''}
     <p class="text-xs opacity-80 mb-2">🏆 = tournoi remporté depuis le début de sa carrière · 👑 = Master Final remporté</p>
-    ${(()=>{const lt=c.tn.slice().sort((x,y)=>(y.date||'').localeCompare(x.date||''))[0];return `<p class="text-xs opacity-80">Dernier tournoi pris en compte : ${lt?`<b>${esc(lt.nom)}</b> (${fd(lt.date)}). Le barème de chaque tournoi est indiqué dans le calendrier ci-dessous.`:'aucun pour le moment.'}</p>`})()}
+    ${(()=>{const lt=c.tn.slice().sort((x,y)=>(y.date||'').localeCompare(x.date||''))[0];return `<p class="text-xs opacity-80">Dernier tournoi pris en compte : ${lt?`<b>${esc(lt.nom)}</b> (terminé le ${fd(lt.fin||lt.date)}). Le barème de chaque tournoi est indiqué dans le calendrier ci-dessous.`:'aucun pour le moment.'}</p>`})()}
   </div>`;
 }
 
