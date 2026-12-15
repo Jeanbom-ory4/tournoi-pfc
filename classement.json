@@ -737,7 +737,7 @@
   {
    "id": "master-2026-12",
    "nom": "Master Final",
-   "date": "2026-12-14",
+   "date": "2026-12-07",
    "type": "master",
    "pf": true,
    "res": [
@@ -774,7 +774,8 @@
      "QF"
     ]
    ],
-   "url": "https://tournoi-master.vercel.app/"
+   "url": "https://tournoi-master.vercel.app/",
+   "fin": "2026-12-14"
   }
  ],
  "saison": 2026,
